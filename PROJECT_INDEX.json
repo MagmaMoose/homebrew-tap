@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated": "2026-11-11",
+  "generated": "2026-11-30",
   "repo": "MagmaMoose/homebrew-tap",
   "description": "Centralised Homebrew tap for MagmaMoose CLI tools with automated formula updates and CI.",
   "maintainers": [
@@ -40,11 +40,11 @@
       "name": "transcribe",
       "file": "Formula/transcribe.rb",
       "version": "1.3.28",
-      "description": "Video/audio transcription with auto-watch, OpenAI summarization, and Slack notifications",
+      "description": "Video/audio transcription with auto-watch, OpenAI summaries, Slack alerts",
       "homepage": "https://github.com/MagmaMoose/grimoire",
       "install_style": "prebuilt_binary",
-      "depends_on": ["ffmpeg", "whisper-cpp"],
-      "platforms": ["macos-arm64", "macos-x86_64", "linux-arm64", "linux-x86_64"]
+      "depends_on": ["ffmpeg", "whisper.cpp"],
+      "platforms": ["macos-arm64"]
     }
   ],
   "workflows": [
