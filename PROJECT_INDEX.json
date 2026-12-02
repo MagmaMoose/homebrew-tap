@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "repo": "MagmaMoose/homebrew-tap",
   "description": "Centralised Homebrew tap for MagmaMoose CLI tools with automated formula updates and CI.",
   "maintainers": [
@@ -43,7 +43,7 @@
       "description": "Video/audio transcription with auto-watch, OpenAI summaries, Slack alerts",
       "homepage": "https://github.com/MagmaMoose/grimoire",
       "install_style": "prebuilt_binary",
-      "depends_on": ["ffmpeg", "whisper.cpp"],
+      "depends_on": ["macos: :sequoia", "arch: :arm64", "ffmpeg", "whisper.cpp"],
       "platforms": ["macos-arm64"]
     }
   ],
@@ -53,23 +53,23 @@
       "name": "Security",
       "purpose": "Net-new security gating via Chargate marketplace action on PRs",
       "action": "magmamoose/chargate",
-      "action_version": "v2.11.71",
-      "triggers": ["pull_request"]
+      "action_version": "v2.11.73",
+      "triggers": ["pull_request", "push"]
     },
     {
       "file": ".github/workflows/quality.yml",
       "name": "Quality",
       "purpose": "Patch-coverage gating via Brimyr marketplace action on PRs",
       "action": "magmamoose/brimyr",
-      "action_version": "v1.11.1",
+      "action_version": "v1.12.0",
       "triggers": ["pull_request"]
     },
     {
       "file": ".github/workflows/ci.yml",
       "name": "CI",
       "purpose": "brew audit, brew style, brew test across macOS runners",
-      "triggers": ["pull_request", "push"],
-      "platforms": ["macos-14", "macos-15"]
+      "triggers": ["pull_request", "push", "workflow_dispatch"],
+      "platforms": ["macos-latest", "macos-15"]
     },
     {
       "file": ".github/workflows/auto-update.yml",
