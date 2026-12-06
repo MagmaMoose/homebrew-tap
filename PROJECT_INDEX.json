@@ -8,11 +8,11 @@
   ],
   "formulas": [
     {
-      "name": "auto-heijn",
-      "file": "Formula/auto-heijn.rb",
-      "version": "0.3.0",
+      "name": "gezond",
+      "file": "Formula/gezond.rb",
+      "version": "0.9.10",
       "description": "Sync an Apple Reminders shopping list to an Albert Heijn basket server",
-      "homepage": "https://github.com/CalebSargeant/auto-heijn",
+      "homepage": "https://github.com/CalebSargeant/gezond",
       "install_style": "python_script_with_bundled_binary",
       "depends_on": ["macos: :sonoma"],
       "platforms": ["macos-arm64", "macos-x86_64"],
