@@ -1,8 +1,8 @@
 class Transcribe < Formula
   desc "Video/audio transcription with auto-watch, OpenAI summaries, Slack alerts"
   homepage "https://github.com/MagmaMoose/grimoire"
-  url "https://github.com/MagmaMoose/grimoire/releases/download/v1.3.36/transcribe-macos-arm64"
-  sha256 "4b20d107a38226420473633becbc6a39f55aa27767c0d7ebf0d3d663a1d1b83f" # DevSkim: ignore DS173237
+  url "https://github.com/MagmaMoose/grimoire/releases/download/v1.3.37/transcribe-macos-arm64"
+  sha256 "16de1637961c19739db0c60513a60e92af53633af8733528164ca3e3f6741424" # DevSkim: ignore DS173237
   license "MIT"
 
   depends_on arch: :arm64
