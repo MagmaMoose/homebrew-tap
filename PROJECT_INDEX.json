@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated": "2026-12-16",
+  "generated": "2026-12-23",
   "repo": "MagmaMoose/homebrew-tap",
   "description": "Centralised Homebrew tap for MagmaMoose CLI tools with automated formula updates and CI.",
   "maintainers": [
@@ -39,7 +39,7 @@
     {
       "name": "transcribe",
       "file": "Formula/transcribe.rb",
-      "version": "1.3.35",
+      "version": "1.3.39",
       "description": "Video/audio transcription with auto-watch, OpenAI summaries, Slack alerts",
       "homepage": "https://github.com/MagmaMoose/grimoire",
       "install_style": "prebuilt_binary",
@@ -53,7 +53,7 @@
       "name": "Security",
       "purpose": "Net-new security gating via Chargate marketplace action on PRs",
       "action": "magmamoose/chargate",
-      "action_version": "v2.11.73",
+      "action_version": "v2.11.81",
       "triggers": ["pull_request", "push"]
     },
     {
@@ -61,7 +61,7 @@
       "name": "Quality",
       "purpose": "Patch-coverage gating via Brimyr marketplace action on PRs",
       "action": "magmamoose/brimyr",
-      "action_version": "v1.12.0",
+      "action_version": "v1.12.2",
       "triggers": ["pull_request"]
     },
     {
@@ -93,7 +93,7 @@
       "file": ".github/workflows/release.yml",
       "name": "Release",
       "purpose": "Diatreme release workflow — GitHub Releases on merge to main",
-      "triggers": ["pull_request", "push to main"]
+      "triggers": ["pull_request", "push to main", "workflow_dispatch"]
     },
     {
       "file": ".github/workflows/semantic-release.yaml",
