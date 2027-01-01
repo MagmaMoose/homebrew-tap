@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated": "2026-12-23",
+  "generated": "2026-12-30",
   "repo": "MagmaMoose/homebrew-tap",
   "description": "Centralised Homebrew tap for MagmaMoose CLI tools with automated formula updates and CI.",
   "maintainers": [
@@ -53,7 +53,7 @@
       "name": "Security",
       "purpose": "Net-new security gating via Chargate marketplace action on PRs",
       "action": "magmamoose/chargate",
-      "action_version": "v2.11.81",
+      "action_version": "v2.11.83",
       "triggers": ["pull_request", "push"]
     },
     {
@@ -61,7 +61,7 @@
       "name": "Quality",
       "purpose": "Patch-coverage gating via Brimyr marketplace action on PRs",
       "action": "magmamoose/brimyr",
-      "action_version": "v1.12.2",
+      "action_version": "v1.13.1",
       "triggers": ["pull_request"]
     },
     {
